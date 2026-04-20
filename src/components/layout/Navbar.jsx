@@ -1,21 +1,43 @@
 import { useState, useEffect } from 'react'
+import { useTranslation } from 'react-i18next'
+import { Moon, Sun } from 'lucide-react'
+import { getTheme, toggleTheme } from '../../theme'
 
 const links = [
-  { label: 'About',    href: '#about' },
-  { label: 'Stack',    href: '#stack' },
-  { label: 'Projects', href: '#projects' },
-  { label: 'QA',       href: '#qa' },
-  { label: 'Contact',  href: '#contact' },
+  { labelKey: 'nav.about',    href: '#about' },
+  { labelKey: 'nav.stack',    href: '#stack' },
+  { labelKey: 'nav.projects', href: '#projects' },
+  { labelKey: 'nav.qa',       href: '#qa' },
+  { labelKey: 'nav.contact',  href: '#contact' },
 ]
 
 export function Navbar() {
+  const { t, i18n } = useTranslation()
   const [scrolled, setScrolled] = useState(false)
   const [menuOpen, setMenuOpen] = useState(false)
+  const [theme, setTheme] = useState(() => getTheme())
+
+  const currentLang = (i18n.resolvedLanguage || i18n.language || 'es').split('-')[0]
+  const nextLang = currentLang === 'es' ? 'en' : 'es'
+  const toggleLanguage = async () => {
+    await i18n.changeLanguage(nextLang)
+  }
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 20)
     window.addEventListener('scroll', onScroll)
     return () => window.removeEventListener('scroll', onScroll)
+  }, [])
+
+  useEffect(() => {
+    const onThemeChange = (event) => {
+      const nextTheme = event?.detail?.theme
+      if (nextTheme) setTheme(nextTheme)
+      else setTheme(getTheme())
+    }
+
+    window.addEventListener('themechange', onThemeChange)
+    return () => window.removeEventListener('themechange', onThemeChange)
   }, [])
 
   return (
@@ -37,25 +59,43 @@ export function Navbar() {
                 href={l.href}
                 className="text-[13px] font-medium tracking-[0.08em] uppercase text-soft hover:text-ink transition-colors duration-200"
               >
-                {l.label}
+                {t(l.labelKey)}
               </a>
             </li>
           ))}
         </ul>
 
-        {/* CTA desktop */}
-        <a
-          href="#contact"
-          className="hidden md:inline-flex items-center gap-2 bg-ink text-snow text-xs font-medium px-5 py-2.5 rounded-full hover:bg-steel transition-colors duration-200"
-        >
-          Hire me
-        </a>
+        {/* Actions desktop */}
+        <div className="hidden md:flex items-center gap-3">
+          <button
+            type="button"
+            onClick={() => setTheme(toggleTheme())}
+            aria-label={t('nav.toggleTheme')}
+            className="w-10 h-10 card-glass rounded-xl flex items-center justify-center text-ink/70 hover:text-ink hover:bg-periwinkle/20 transition-colors"
+          >
+            {theme === 'dark' ? <Sun size={16} /> : <Moon size={16} />}
+          </button>
+          <button
+            type="button"
+            onClick={toggleLanguage}
+            aria-label={t('nav.toggleLanguage')}
+            className="w-10 h-10 card-glass rounded-xl flex items-center justify-center text-xs font-semibold tracking-widest text-ink/70 hover:text-ink hover:bg-periwinkle/20 transition-colors"
+          >
+            {t(`nav.languageShort.${nextLang}`)}
+          </button>
+          <a
+            href="#contact"
+            className="inline-flex items-center gap-2 bg-ink text-snow text-xs font-medium px-5 py-2.5 rounded-full hover:bg-steel transition-colors duration-200"
+          >
+            {t('nav.hireMe')}
+          </a>
+        </div>
 
         {/* Hamburger mobile */}
         <button
           onClick={() => setMenuOpen(!menuOpen)}
           className="md:hidden w-9 h-9 card-glass rounded-xl flex flex-col items-center justify-center gap-1.5 relative z-50"
-          aria-label="Toggle menu"
+          aria-label={t('nav.toggleMenu')}
         >
           <span className={`block w-4 h-px bg-ink transition-all duration-300 ${menuOpen ? 'rotate-45 translate-y-[5px]' : ''}`} />
           <span className={`block w-4 h-px bg-ink transition-all duration-300 ${menuOpen ? 'opacity-0' : ''}`} />
@@ -74,17 +114,44 @@ export function Navbar() {
                 onClick={() => setMenuOpen(false)}
                 className="block text-sm font-medium text-soft hover:text-ink px-3 py-2.5 rounded-xl hover:bg-periwinkle/20 transition-all"
               >
-                {l.label}
+                {t(l.labelKey)}
               </a>
             </li>
           ))}
+          <li className="mt-2 pt-2 border-t border-periwinkle/30">
+            <button
+              type="button"
+              onClick={() => {
+                setTheme(toggleTheme())
+                setMenuOpen(false)
+              }}
+              className="w-full flex items-center justify-center gap-2 text-center text-xs font-medium py-2.5 rounded-xl hover:bg-periwinkle/20 transition-colors"
+              aria-label={t('nav.toggleTheme')}
+            >
+              {theme === 'dark' ? <Sun size={16} /> : <Moon size={16} />}
+              {t('nav.toggleTheme')}
+            </button>
+          </li>
+          <li className="mt-2 pt-2 border-t border-periwinkle/30">
+            <button
+              type="button"
+              onClick={async () => {
+                await toggleLanguage()
+                setMenuOpen(false)
+              }}
+              className="w-full text-center text-xs font-medium py-2.5 rounded-xl hover:bg-periwinkle/20 transition-colors"
+              aria-label={t('nav.toggleLanguage')}
+            >
+              {t('nav.toggleLanguage')}: {t(`nav.languageShort.${nextLang}`)}
+            </button>
+          </li>
           <li className="mt-2 pt-2 border-t border-periwinkle/30">
             <a
               href="#contact"
               onClick={() => setMenuOpen(false)}
               className="block text-center text-xs font-medium bg-ink text-snow py-2.5 rounded-xl hover:bg-steel transition-colors"
             >
-              Hire me
+              {t('nav.hireMe')}
             </a>
           </li>
         </ul>

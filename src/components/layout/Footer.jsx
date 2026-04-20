@@ -1,10 +1,11 @@
 import { Linkedin, Github, Mail } from 'lucide-react'
+import { useTranslation } from 'react-i18next'
 
 const links = [
-  { label: 'Stack',    href: '#stack' },
-  { label: 'Projects', href: '#projects' },
-  { label: 'QA',       href: '#qa' },
-  { label: 'Contact',  href: '#contact' },
+  { labelKey: 'nav.stack',    href: '#stack' },
+  { labelKey: 'nav.projects', href: '#projects' },
+  { labelKey: 'nav.qa',       href: '#qa' },
+  { labelKey: 'nav.contact',  href: '#contact' },
 ]
 
 const socials = [
@@ -14,6 +15,7 @@ const socials = [
 ]
 
 export function Footer() {
+  const { t } = useTranslation()
   const year = new Date().getFullYear()
 
   return (
@@ -27,14 +29,14 @@ export function Footer() {
           <div className="max-w-xs">
             <p className="font-serif text-2xl text-ink tracking-tight mb-2">Agostina Torres</p>
             <p className="text-soft text-sm font-light leading-relaxed">
-              Fullstack Developer · QA Specialist · AI Engineer 
+              {t('footer.role')}
             </p>
           </div>
 
           {/* Nav links */}
           <div>
             <p className="text-[10px] font-medium tracking-[0.12em] uppercase text-soft mb-4">
-              Navigation
+              {t('footer.navigation')}
             </p>
             <ul className="flex flex-col gap-2 list-none">
               {links.map(l => (
@@ -43,7 +45,7 @@ export function Footer() {
                     href={l.href}
                     className="text-sm text-soft hover:text-ink transition-colors duration-200"
                   >
-                    {l.label}
+                    {t(l.labelKey)}
                   </a>
                 </li>
               ))}
@@ -53,7 +55,7 @@ export function Footer() {
           {/* Socials */}
           <div>
             <p className="text-[10px] font-medium tracking-[0.12em] uppercase text-soft mb-4">
-              Contact
+              {t('footer.contact')}
             </p>
             <div className="flex flex-col gap-3">
               {socials.map(s => (
@@ -76,13 +78,13 @@ export function Footer() {
           {/* CTA */}
           <div className="flex flex-col gap-3">
             <p className="text-[10px] font-medium tracking-[0.12em] uppercase text-soft mb-1">
-              Ready to build?
+              {t('footer.ctaTitle')}
             </p>
             <a
               href="#contact"
               className="inline-flex items-center gap-2 bg-ink text-snow text-xs font-medium px-6 py-3 rounded-full hover:bg-steel transition-colors duration-200 w-fit"
             >
-              Hire me
+              {t('footer.hireMe')}
               <svg className="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                 <path d="M7 17L17 7M7 7h10v10"/>
               </svg>
@@ -94,10 +96,10 @@ export function Footer() {
         {/* Divider */}
         <div className="border-t border-periwinkle/30 pt-6 flex flex-col sm:flex-row items-center justify-between gap-3">
           <p className="text-[11px] text-soft/70">
-            © {year} <span className="font-serif italic">Agostina Torres</span>. All rights reserved.
+            © {year} <span className="font-serif italic">Agostina Torres</span>. {t('footer.rights')}
           </p>
           <p className="text-[11px] text-soft/50">
-            Designed & built with care
+            {t('footer.madeWithCare')}
           </p>
         </div>
 

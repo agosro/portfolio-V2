@@ -1,0 +1,143 @@
+{
+  "nav": {
+    "about": "Sobre mí",
+    "stack": "Stack",
+    "projects": "Proyectos",
+    "qa": "QA",
+    "contact": "Contacto",
+    "hireMe": "Contrátame",
+    "toggleMenu": "Abrir menú",
+    "toggleLanguage": "Cambiar idioma",
+    "toggleTheme": "Cambiar tema",
+    "languageShort": {
+      "es": "ES",
+      "en": "EN"
+    }
+  },
+  "hero": {
+    "available": "Disponible para trabajar",
+    "role": "Desarrolladora de Software · QA Specialist · AI Engineer",
+    "description": "Creo productos digitales inteligentes y bien testeados — desde la arquitectura hasta el deployment, con calidad en cada capa.",
+    "viewWork": "Ver proyectos",
+    "getInTouch": "Contáctame",
+    "scrollHint": "Scroll para explorar"
+  },
+  "about": {
+    "label": "Quién soy",
+    "title": "Sobre mí",
+    "subtitle": "Soy Agostina Torres, desarrolladora fullstack con fuerte experiencia en QA y en integración de IA. Construyo productos digitales inteligentes y bien testeados, cuidando la calidad, el performance y la experiencia de usuario.",
+    "cards": {
+      "fullstack": {
+        "title": "Desarrollo Fullstack",
+        "description": "Construcción de aplicaciones web end-to-end con tecnologías modernas. Desde frontends en React hasta backends en Node.js, creando experiencias sólidas con código limpio y escalable."
+      },
+      "qa": {
+        "title": "Excelencia en QA",
+        "description": "Estrategias de testing completas con frameworks de automatización (Cypress, WebdriverIO) y testing manual meticuloso. Calidad en cada capa de la aplicación."
+      },
+      "ai": {
+        "title": "IA y Automatización",
+        "description": "Integración de sistemas inteligentes y automatización de flujos. Experiencia con LLMs, pipelines RAG y automatizaciones para features inteligentes."
+      },
+      "perf": {
+        "title": "Performance y Optimización",
+        "description": "Aplicaciones rápidas y responsivas. Enfoque en optimización, queries eficientes y una experiencia fluida en todos los dispositivos."
+      }
+    }
+  },
+  "stack": {
+    "label": "Experiencia",
+    "title": "Tech Stack",
+    "subtitle": "Herramientas y tecnologías que uso a lo largo de todo el ciclo de desarrollo.",
+    "categories": {
+      "frontend": "Frontend",
+      "backend": "Backend",
+      "aiml": "IA / ML",
+      "databases": "Bases de datos",
+      "qaTesting": "QA y Testing",
+      "tools": "Herramientas"
+    }
+  },
+  "projects": {
+    "label": "Desarrollo",
+    "title": "Proyectos",
+    "subtitle": "Productos fullstack y con IA que diseñé y construí."
+  },
+  "qaWork": {
+    "label": "Quality Assurance",
+    "title": "Trabajo QA",
+    "subtitle": "Documentación de game testing, reportes de bugs y casos de prueba — todo compilado en Notion.",
+    "cardTitle": "Portfolio de QA Game Testing",
+    "cardDescription": "Reportes de bugs, casos de prueba y documentación para proyectos de game testing.",
+    "viewOnNotion": "Ver en Notion"
+  },
+  "contact": {
+    "label": "Hablemos",
+    "title": "Contacto",
+    "intro": "Ya sea un proyecto, un puesto o simplemente para conectar — me encantaría leerte.",
+    "freelanceTitle": "Disponible para proyectos freelance",
+    "freelanceBody": "Actualmente estoy tomando nuevos proyectos y me encantaría conocer el tuyo.",
+    "form": {
+      "nameLabel": "Nombre",
+      "namePlaceholder": "Tu nombre",
+      "emailLabel": "Email",
+      "emailPlaceholder": "tu@email.com",
+      "subjectLabel": "Asunto",
+      "subjectPlaceholder": "¿De qué se trata?",
+      "messageLabel": "Mensaje",
+      "messagePlaceholder": "Contame sobre tu proyecto...",
+      "send": "Enviar mensaje →",
+      "sending": "Enviando...",
+      "success": "✓ ¡Mensaje enviado! Te respondo pronto.",
+      "error": "Algo salió mal. Probá de nuevo o escribime por email."
+    },
+    "altAvailable": "Disponible para trabajar"
+  },
+  "footer": {
+    "role": "Desarrolladora Fullstack · QA Specialist · AI Engineer",
+    "navigation": "Navegación",
+    "contact": "Contacto",
+    "ctaTitle": "¿Construimos algo?",
+    "hireMe": "Contratame",
+    "rights": "Todos los derechos reservados.",
+    "madeWithCare": "Diseñado y construido con cariño"
+  },
+  "projectCard": {
+    "github": "GitHub",
+    "liveDemo": "Demo",
+    "addScreenshot": "Agregar screenshot",
+    "readMore": "Ver más",
+    "readLess": "Ver menos"
+  },
+  "carousel": {
+    "prev": "Anterior",
+    "next": "Siguiente",
+    "goToProject": "Ir al proyecto {{num}}"
+  },
+  "projectsData": {
+    "sooni": {
+      "title": "SOONI Skincare - E-commerce",
+      "description": "E-commerce fullstack de skincare coreano. Catálogo, carrito persistente, checkout con MercadoPago, tracking de pedidos, dashboard admin con roles, Google OAuth y scripts de seed."
+    },
+    "docuassist": {
+      "title": "DocuAssist AI - Sistema RAG",
+      "description": "Sistema RAG completo para consultas sobre documentación técnica: clasificación de intención, pipeline RAG (ChromaDB + Cohere), inferencia automática de filtros, historial persistente y UI en React."
+    },
+    "maestro": {
+      "title": "Maestro de los Cuentos",
+      "description": "Asistente de storytelling con IA que genera historias y responde preguntas usando LLMs, embeddings y técnicas RAG, con foco en respuestas fundamentadas y con contexto."
+    },
+    "school": {
+      "title": "Sistema de Gestión Escolar",
+      "description": "Sistema integral desarrollado como tesis. Gestión de alumnos, docentes, cursos, calificaciones, reportes y control de acceso por roles."
+    },
+    "weather": {
+      "title": "Weather App",
+      "description": "App del clima con gatitos que cambian según el tiempo, pronóstico en tiempo real, toggle de idioma y diseño responsive."
+    },
+    "pomodoro": {
+      "title": "Pomodoro Kitty",
+      "description": "Timer Pomodoro simple con modos de trabajo y descanso, alertas visuales/sonoras y diseño responsive."
+    }
+  }
+}

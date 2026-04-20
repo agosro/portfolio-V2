@@ -8,8 +8,8 @@ import pomodoroImg from '../assets/images/pomodoro-kitty.png'
 export const projects = [
   {
     id: 1,
-    title: 'SOONI Skincare - E-commerce',
-    description: 'Full-stack e-commerce for Korean skincare. Product catalog, persistent cart, MercadoPago checkout, order tracking, admin dashboard with role-based access, Google OAuth, and seed scripts.',
+    titleKey: 'projectsData.sooni.title',
+    descriptionKey: 'projectsData.sooni.description',
     image: sooniImg,
     tags: [
       { label: 'React' },
@@ -25,8 +25,8 @@ export const projects = [
   },
   {
     id: 2,
-    title: 'DocuAssist AI - RAG System',
-    description: 'Complete RAG system for technical documentation queries: intent classification, RAG pipeline (ChromaDB + Cohere), automatic filter inference, persistent history, and a React-based UI.',
+    titleKey: 'projectsData.docuassist.title',
+    descriptionKey: 'projectsData.docuassist.description',
     image: docuassistImg,
     tags: [
       { label: 'AI', variant: 'ai' },
@@ -46,8 +46,8 @@ export const projects = [
   },
   {
     id: 3,
-    title: 'Maestro de los Cuentos',
-    description: 'AI-powered storytelling assistant that generates and answers questions about stories using LLMs, embeddings, and RAG techniques, focusing on grounded and context-aware responses.',
+    titleKey: 'projectsData.maestro.title',
+    descriptionKey: 'projectsData.maestro.description',
     image: maestroImg,
     tags: [
       { label: 'AI', variant: 'ai' },
@@ -67,8 +67,8 @@ export const projects = [
   },
   {
     id: 4,
-    title: 'School Management System',
-    description: 'Comprehensive school management system developed as my thesis. Handles students, teachers, courses, grades, reports, and role-based access control.',
+    titleKey: 'projectsData.school.title',
+    descriptionKey: 'projectsData.school.description',
     image: tesisImg,
     tags: [
       { label: 'React' },
@@ -82,8 +82,8 @@ export const projects = [
   },
   {
     id: 5,
-    title: 'Weather App',
-    description: 'A fun weather web app featuring kittens that change with the weather, with real-time forecasts, language toggle, and a responsive design.',
+    titleKey: 'projectsData.weather.title',
+    descriptionKey: 'projectsData.weather.description',
     image: weatherImg,
     tags: [
       { label: 'JavaScript' },
@@ -95,8 +95,8 @@ export const projects = [
   },
   {
     id: 6,
-    title: 'Pomodoro Kitty',
-    description: 'A simple Pomodoro timer web app with work and break modes, visual/audio alerts, and a responsive design.',
+    titleKey: 'projectsData.pomodoro.title',
+    descriptionKey: 'projectsData.pomodoro.description',
     image: pomodoroImg,
     tags: [
       { label: 'JavaScript' },

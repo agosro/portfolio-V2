@@ -3,8 +3,10 @@ import { SectionHeader } from '../ui/SectionHeader'
 import { ProjectCard } from '../ui/ProjectCard'
 import { CarouselControls } from '../ui/CarouselControls'
 import { projects } from '../../data/projects'
+import { useTranslation } from 'react-i18next'
 
 export function Projects() {
+  const { t } = useTranslation()
   const [current, setCurrent] = useState(0)
   const [cardWidth, setCardWidth] = useState(432) // default lg
   const [isDragging, setIsDragging] = useState(false)
@@ -74,12 +76,12 @@ export function Projects() {
     : `translateX(-${current * cardWidth}px)`
 
   return (
-    <section id="projects" className="w-full py-24">
+    <section id="projects" className="w-full py-24" data-reveal>
       <div className="max-w-[1200px] mx-auto px-[5vw]">
         <SectionHeader
-          label="Development"
-          title="Projects"
-          subtitle="Fullstack and AI-powered products I designed and built."
+          label={t('projects.label')}
+          title={t('projects.title')}
+          subtitle={t('projects.subtitle')}
         />
 
         {/* Carrusel */}
@@ -100,7 +102,12 @@ export function Projects() {
             style={{ transform }}
           >
             {projects.map(p => (
-              <ProjectCard key={p.id} {...p} />
+              <ProjectCard
+                key={p.id}
+                {...p}
+                title={t(p.titleKey)}
+                description={t(p.descriptionKey)}
+              />
             ))}
           </div>
         </div>

@@ -11,7 +11,7 @@ export function QACard({ type, dot = 'default', title, description, notionUrl })
       href={notionUrl}
       target="_blank"
       rel="noopener noreferrer"
-      className="card-glass rounded-2xl p-6 block relative hover:-translate-y-2 hover:shadow-lg transition-all duration-300"
+      className="card-glass rounded-2xl p-6 block relative hover:-translate-y-2 transition-all duration-300"
     >
       <span className="absolute top-5 right-5 text-[10px] font-medium tracking-wide text-soft bg-black/10 rounded px-1.5 py-0.5">
         Notion ↗
