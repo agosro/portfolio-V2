@@ -14,7 +14,6 @@ export function About() {
           <p>{t('about.background')}</p>
           <p style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
             <span className="pill">Español / English</span>
-            <span className="pill peri2">{t('about.talks')}</span>
           </p>
         </div>
       </div>
