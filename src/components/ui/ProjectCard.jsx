@@ -1,3 +1,4 @@
+import { ArrowUpRight, Github } from 'lucide-react'
 import { useTranslation } from 'react-i18next'
 
 export function ProjectCard({ id, color, file, badge, badgeKey, image, tags, github, live }) {
@@ -19,8 +20,8 @@ export function ProjectCard({ id, color, file, badge, badgeKey, image, tags, git
         </div>
       </div>
       <footer>
-        {live && <a className="btn peri" href={live} target="_blank" rel="noopener noreferrer">Demo ↗</a>}
-        <a className={`btn ${live ? '' : 'teal'}`} href={github} target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        {live && <a className="btn peri" href={live} target="_blank" rel="noopener noreferrer">Demo<ArrowUpRight size={16} aria-hidden="true" /></a>}
+        <a className={`btn ${live ? '' : 'teal'}`} href={github} target="_blank" rel="noopener noreferrer"><Github size={16} aria-hidden="true" />GitHub</a>
       </footer>
     </article>
   )

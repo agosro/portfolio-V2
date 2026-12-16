@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import emailjs from '@emailjs/browser'
+import { Github, Linkedin, Mail } from 'lucide-react'
 import { useTranslation } from 'react-i18next'
 import { Recaptcha } from '../ui/Recaptcha'
 
@@ -58,10 +59,10 @@ export function Contact() {
         <h2 className="script">{t('contact.title')}</h2>
         <p>{t('contact.intro')}</p>
         <div className="links">
-          <a className="btn" href="https://www.linkedin.com/in/agosro/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
-          <a className="btn" href="https://github.com/agosro" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          <a className="btn" href="https://www.linkedin.com/in/agosro/" target="_blank" rel="noopener noreferrer"><Linkedin size={18} aria-hidden="true" />LinkedIn</a>
+          <a className="btn" href="https://github.com/agosro" target="_blank" rel="noopener noreferrer"><Github size={18} aria-hidden="true" />GitHub</a>
         </div>
-        <p><a href="mailto:agosrotorres@gmail.com">✉ agosrotorres@gmail.com</a></p>
+        <p><a href="mailto:agosrotorres@gmail.com" style={{ display: 'inline-flex', alignItems: 'center', gap: 8 }}><Mail size={18} aria-hidden="true" />agosrotorres@gmail.com</a></p>
       </div>
       <form onSubmit={handleSubmit}>
         {field('name')}
