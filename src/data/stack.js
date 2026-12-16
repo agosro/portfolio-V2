@@ -1,8 +1,8 @@
 export const stack = [
-  { icon: 'Code',      categoryKey: 'stack.categories.frontend',  category: 'Frontend',     items: ['React', 'Next.js', 'Bootstrap', 'Tailwind CSS', 'JavaScript', 'HTML/CSS'] },
-  { icon: 'Server',    categoryKey: 'stack.categories.backend',   category: 'Backend',      items: ['Node.js', 'Express.js', 'REST APIs', 'Java'] },
-  { icon: 'Bot',       categoryKey: 'stack.categories.aiml',      category: 'AI / ML',      items: ['LangChain', 'OpenAI API', 'RAG', 'Python', 'FastAPI','Cohere','ChromaDB'  ] },
-  { icon: 'Database',  categoryKey: 'stack.categories.databases', category: 'Databases',    items: ['MySQL', 'MongoDB', 'Microsoft SQL Server','PostgreSQL' ] },
-  { icon: 'TestTube2', categoryKey: 'stack.categories.qaTesting', category: 'QA & Testing', items: ['Game Testing','Playwright', 'Cypress', 'WebdriverIO', 'Mocha', 'Chai', 'Cucumber', 'POM', 'Jest', 'SuperTest' ] },
-  { icon: 'Wrench',    categoryKey: 'stack.categories.tools',     category: 'Tools',        items: ['Git', 'Figma', 'VS Code', 'Trello', 'Postman'] },
+  { key: 'llms', color: 'peri', items: ['Azure OpenAI', 'OpenAI API', 'Claude · agentes', 'Cohere', 'LangChain', 'LangGraph', 'Prompt engineering'] },
+  { key: 'rag', color: 'lime', items: ['Azure AI Search', 'Document Intelligence', 'ChromaDB', 'Embeddings', 'Chunking', { key: 'stack.hybrid' }, { key: 'stack.ragEval' }] },
+  { key: 'data', color: 'peri2', items: ['PostgreSQL', 'Azure Cosmos DB', 'SQL Server', 'MySQL', 'MongoDB'] },
+  { key: 'backend', color: 'teal', items: ['Python', 'FastAPI', 'Node.js', 'Express', 'Java', 'Spring Boot', 'REST APIs'] },
+  { key: 'frontend', color: 'white', items: ['React', 'TypeScript', 'JavaScript', 'Next.js', 'Tailwind CSS', 'HTML / CSS'] },
+  { key: 'qa', color: 'deep', items: ['Playwright', 'Cypress', 'WebdriverIO', 'Jest', 'Cucumber', 'Postman', 'Git', 'Figma'] },
 ]

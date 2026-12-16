@@ -1,55 +1,44 @@
-import { SectionHeader } from '../ui/SectionHeader'
-import { Code2, Bug, Zap, Shield } from 'lucide-react'
-import { useTranslation } from 'react-i18next'
+import { Trans, useTranslation } from 'react-i18next'
 
 export function About() {
   const { t } = useTranslation()
-  const expertise = [
-    {
-      icon: Code2,
-      title: t('about.cards.fullstack.title'),
-      description: t('about.cards.fullstack.description'),
-    },
-    {
-      icon: Bug,
-      title: t('about.cards.qa.title'),
-      description: t('about.cards.qa.description'),
-    },
-    {
-      icon: Shield,
-      title: t('about.cards.ai.title'),
-      description: t('about.cards.ai.description'),
-    },
-    {
-      icon: Zap,
-      title: t('about.cards.perf.title'),
-      description: t('about.cards.perf.description'),
-    },
-  ]
 
   return (
-    <section id="about" className="w-full py-24" data-reveal>
-      <div className="max-w-[1200px] mx-auto px-[5vw]">
-      <SectionHeader
-        label={t('about.label')}
-        title={t('about.title')}
-        subtitle={t('about.subtitle')}
-      />
-
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mt-16">
-        {expertise.map((item, idx) => (
-          <div
-            key={idx}
-            className="card-glass rounded-2xl p-6 hover:-translate-y-1 transition-all duration-300 flex flex-col"
-          >
-            <div className="w-12 h-12 rounded-full bg-periwinkle/20 border border-periwinkle/40 flex items-center justify-center mb-4 flex-shrink-0">
-              <item.icon className="w-6 h-6 text-periwinkle" />
-            </div>
-            <h3 className="text-base font-bold text-ink mb-3 tracking-tight">{item.title}</h3>
-            <p className="text-soft text-sm font-light leading-relaxed flex-1">{item.description}</p>
-          </div>
-        ))}
+    <section id="sobre" className="about">
+      <div style={{ position: 'relative' }}>
+        <span className="tab peri">{t('about.tab')}</span>
+        <div className="box note">
+          <span className="ringclip" />
+          <h2>{t('about.title')}</h2>
+          <p><Trans i18nKey="about.intro" components={{ b: <b /> }} /></p>
+          <p>{t('about.background')}</p>
+          <p style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
+            <span className="pill">Español / English</span>
+            <span className="pill peri2">{t('about.talks')}</span>
+          </p>
+        </div>
       </div>
+      <div>
+        <div className="bubble">
+          <span className="pill lime">{t('about.main')}</span>
+          <h3>AI Engineer</h3>
+          <small>RAG · LLMs · Python</small>
+        </div>
+        <div className="bubble teal" style={{ marginLeft: 22 }}>
+          <span className="pill peri">+</span>
+          <h3>Fullstack Developer</h3>
+          <small style={{ color: 'var(--lime)' }}>React · APIs · SQL</small>
+        </div>
+        <div className="bubble peri2">
+          <span className="pill">+</span>
+          <h3>{t('about.analyst')}</h3>
+          <small>{t('about.analystSub')}</small>
+        </div>
+        <div className="bubble" style={{ margin: '0 0 0 22px' }}>
+          <span className="pill lime">+</span>
+          <h3>QA</h3>
+          <small>{t('about.qaSub')}</small>
+        </div>
       </div>
     </section>
   )

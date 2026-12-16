@@ -3,80 +3,105 @@
     "about": "About",
     "stack": "Stack",
     "projects": "Projects",
+    "process": "Process",
     "qa": "QA",
     "contact": "Contact",
-    "hireMe": "Hire me",
-    "toggleMenu": "Toggle menu",
-    "toggleLanguage": "Switch language",
-    "toggleTheme": "Toggle theme",
-    "languageShort": {
-      "es": "ES",
-      "en": "EN"
-    }
+    "language": "Language"
   },
   "hero": {
-    "available": "Available for work",
-    "role": "Software Developer · QA Specialist · AI Engineer",
-    "description": "Building intelligent, well-tested digital products — from architecture to deployment, with quality at every layer.",
-    "viewWork": "View Work",
-    "getInTouch": "Get in Touch",
-    "scrollHint": "Scroll to explore"
+    "hello": "hi, I'm Agos!",
+    "lead": "I bring <b>AI into real work</b>. I build flows from start to finish, so repetitive tasks take less time and people can focus on what matters.",
+    "viewWork": "See projects ↓",
+    "talk": "Let's talk",
+    "available": "Available · Córdoba / Remote"
   },
   "about": {
-    "label": "Who I Am",
-    "title": "About Me",
-    "subtitle": "I'm Agostina Torres, a passionate fullstack developer with deep expertise in QA testing and AI integration. I build intelligent, well-tested digital products with attention to quality, performance, and user experience.",
-    "cards": {
-      "fullstack": {
-        "title": "Fullstack Development",
-        "description": "Building end-to-end web applications with modern technologies. From React frontends to Node.js backends, creating seamless user experiences with clean, scalable code."
-      },
-      "qa": {
-        "title": "QA Excellence",
-        "description": "Comprehensive testing strategies with automated frameworks (Cypress, WebdriverIO) and meticulous manual testing. Ensuring quality at every layer of the application."
-      },
-      "ai": {
-        "title": "AI & Automation",
-        "description": "Integrating intelligent systems and automating workflows. Experience with LLMs, RAG pipelines, and intelligent automation for smart application features."
-      },
-      "perf": {
-        "title": "Performance & Optimization",
-        "description": "Delivering fast, responsive applications. Focused on optimization, efficient database queries, and smooth user interactions across all devices."
-      }
+    "tab": "about-me.md",
+    "title": "basic info",
+    "intro": "I'm <b>Agostina Torres</b>, from Córdoba, Argentina. As an AI Engineer I connect artificial intelligence with everyday tools and processes, and I make sure it meets the needs and expectations of those who use it.",
+    "background": "My background in fullstack development, functional analysis and QA lets me take an idea from the process to a reliable product.",
+    "talks": "Gives AI talks",
+    "main": "main",
+    "analyst": "Functional Analyst",
+    "analystSub": "Product · Flows",
+    "qaSub": "Automation · Manual"
+  },
+  "whatIDo": {
+    "label": "What I do",
+    "title": "AI integrations, from start to finish",
+    "body": "I take a task that is done by hand today and turn it into a working flow: assistants that answer from your own documents, automatic data extraction from files, and AI connected to your apps.",
+    "flow": {
+      "understand": "Understand the problem",
+      "design": "Design the flow",
+      "build": "Build and integrate",
+      "test": "Test",
+      "deliver": "Deliver"
+    },
+    "team": "my team of agents",
+    "teamIntro": "I orchestrate AI agents to move faster at every stage:",
+    "agents": {
+      "research": "Research",
+      "design": "Design",
+      "code": "Code",
+      "review": "Review and test"
     }
   },
   "stack": {
-    "label": "Expertise",
-    "title": "Tech Stack",
-    "subtitle": "Tools and technologies I use across the full development lifecycle.",
+    "title": "Toolbox",
     "categories": {
-      "frontend": "Frontend",
+      "llms": "LLMs & Agents",
+      "rag": "RAG & Search",
+      "data": "Data",
       "backend": "Backend",
-      "aiml": "AI / ML",
-      "databases": "Databases",
-      "qaTesting": "QA & Testing",
-      "tools": "Tools"
-    }
+      "frontend": "Frontend",
+      "qa": "QA & Tools"
+    },
+    "hybrid": "Hybrid search",
+    "ragEval": "RAG evaluation"
   },
   "projects": {
-    "label": "Development",
-    "title": "Projects",
-    "subtitle": "Fullstack and AI-powered products I designed and built."
+    "title": "Selected projects",
+    "all": "All ({{count}})",
+    "ai": "AI & RAG",
+    "web": "Web",
+    "prev": "Previous",
+    "next": "Next",
+    "page": "Page {{num}}",
+    "chatbot": "AI chatbot",
+    "thesis": "Thesis",
+    "productivity": "Productivity"
+  },
+  "process": {
+    "title": "How I work",
+    "analyze": {
+      "tag": "01 · Analyze",
+      "title": "Find the gaps",
+      "body": "I study slow manual tasks to find what to automate."
+    },
+    "design": {
+      "tag": "02 · Design",
+      "title": "Design the flow",
+      "body": "I decide what the AI does, what stays with people and how it all connects."
+    },
+    "validate": {
+      "tag": "03 · Validate",
+      "title": "Evaluate",
+      "body": "I test with real cases and measure whether it improved."
+    },
+    "ship": {
+      "tag": "04 · Ship",
+      "title": "Useful impact",
+      "body": "Clear solutions that save people time."
+    }
   },
   "qaWork": {
-    "label": "Quality Assurance",
-    "title": "QA Work",
-    "subtitle": "Game testing documentation, bug reports and test cases — all compiled in Notion.",
-    "cardTitle": "QA Game Testing Portfolio",
-    "cardDescription": "Bug reports, test cases and documentation for game testing projects.",
-    "viewOnNotion": "View on Notion"
+    "title": "QA Game Testing portfolio",
+    "body": "Bug reports, test cases and documentation, compiled in Notion.",
+    "view": "View on Notion ↗"
   },
   "contact": {
-    "label": "Let's talk",
-    "title": "Get in Touch",
-    "intro": "Whether it's a project, a position, or just to connect — I'd love to hear from you.",
-    "freelanceTitle": "Available for freelance work",
-    "freelanceBody": "I'm currently accepting new projects and would love to hear about yours.",
+    "title": "Shall we build something together?",
+    "intro": "Open to AI Engineering roles, AI integrations and projects where tech meets design.",
     "form": {
       "nameLabel": "Name",
       "namePlaceholder": "Your name",
@@ -86,58 +111,37 @@
       "subjectPlaceholder": "What's it about?",
       "messageLabel": "Message",
       "messagePlaceholder": "Tell me about your project...",
-      "send": "Send Message →",
+      "send": "Send message →",
       "sending": "Sending...",
       "success": "✓ Message sent! I'll get back to you soon.",
-      "error": "Something went wrong. Please try again or email me directly."
-    },
-    "altAvailable": "Available for work"
-  },
-  "footer": {
-    "role": "Fullstack Developer · QA Specialist · AI Engineer",
-    "navigation": "Navigation",
-    "contact": "Contact",
-    "ctaTitle": "Ready to build?",
-    "hireMe": "Hire me",
-    "rights": "All rights reserved.",
-    "madeWithCare": "Designed & built with care"
-  },
-  "projectCard": {
-    "github": "GitHub",
-    "liveDemo": "Live Demo",
-    "addScreenshot": "Add screenshot",
-    "readMore": "Read more",
-    "readLess": "Read less"
-  },
-  "carousel": {
-    "prev": "Previous",
-    "next": "Next",
-    "goToProject": "Go to project {{num}}"
+      "error": "Something went wrong. Please try again or email me directly.",
+      "captcha": "Tick the \"I'm not a robot\" box to send."
+    }
   },
   "projectsData": {
-    "sooni": {
-      "title": "SOONI Skincare - E-commerce",
-      "description": "Full-stack e-commerce for Korean skincare. Product catalog, persistent cart, MercadoPago checkout, order tracking, admin dashboard with role-based access, Google OAuth, and seed scripts."
-    },
     "docuassist": {
-      "title": "DocuAssist AI - RAG System",
-      "description": "Complete RAG system for technical documentation queries: intent classification, RAG pipeline (ChromaDB + Cohere), automatic filter inference, persistent history, and a React-based UI."
+      "title": "DocuAssist AI",
+      "description": "RAG system to query technical documentation: intent classification, automatic filter inference, persistent history and a React UI."
     },
     "maestro": {
       "title": "Maestro de los Cuentos",
-      "description": "AI-powered storytelling assistant that generates and answers questions about stories using LLMs, embeddings, and RAG techniques, focusing on grounded and context-aware responses."
+      "description": "Storytelling assistant that generates stories and answers questions with LLMs, embeddings and RAG, focused on grounded answers."
+    },
+    "sooni": {
+      "title": "SOONI Skincare",
+      "description": "Fullstack Korean skincare store: persistent cart, MercadoPago checkout, order tracking, admin dashboard with roles and Google OAuth."
     },
     "school": {
-      "title": "School Management System",
-      "description": "Comprehensive school management system developed as my thesis. Handles students, teachers, courses, grades, reports, and role-based access control."
+      "title": "School Management (Thesis)",
+      "description": "Students, teachers, courses, grades, reports and role-based access control."
     },
     "weather": {
       "title": "Weather App",
-      "description": "A fun weather web app featuring kittens that change with the weather, with real-time forecasts, language toggle, and a responsive design."
+      "description": "Weather app with kittens that change with the sky, real-time forecast and language toggle."
     },
     "pomodoro": {
       "title": "Pomodoro Kitty",
-      "description": "A simple Pomodoro timer web app with work and break modes, visual/audio alerts, and a responsive design."
+      "description": "Pomodoro timer with work and break modes, visual and sound alerts."
     }
   }
 }
