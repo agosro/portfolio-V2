@@ -54,7 +54,8 @@
       "data": "Data",
       "backend": "Backend",
       "frontend": "Frontend",
-      "qa": "QA & Tools"
+      "qa": "QA & Tools",
+      "methods": "Methodologies"
     },
     "hybrid": "Hybrid search",
     "ragEval": "RAG evaluation"

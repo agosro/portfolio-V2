@@ -103,3 +103,6 @@ h3{font-size:1.17em}
 @media(max-width:920px){.grid3{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:620px){.grid3{grid-template-columns:1fr}}
 @media(min-width:1300px){body{font-size:17px}.case{grid-template-columns:1fr 340px;padding:44px}.contact{padding:48px;gap:64px}}
+
+@media(min-width:921px){.grid3>:last-child:nth-child(3n+1){grid-column:1/-1}}
+@media(min-width:621px) and (max-width:920px){.grid3>:last-child:nth-child(odd){grid-column:1/-1}}
