@@ -1,16 +1,28 @@
 import sooniImg from '../assets/images/sooni.png'
 import docuassistImg from '../assets/images/docuassist.png'
 import maestroImg from '../assets/images/chatbot.png'
+import mangoImg from '../assets/images/tracker-mango.png'
 import tesisImg from '../assets/images/tesis.png'
 import weatherImg from '../assets/images/weather.png'
 import pomodoroImg from '../assets/images/pomodoro-kitty.png'
 
 export const projects = [
   {
+    id: 'mango',
+    category: 'ia',
+    color: 'peri',
+    file: '01 · tracker-calorias',
+    badgeKey: 'projects.assistant',
+    image: mangoImg,
+    tags: ['Python', 'FastAPI', 'Gemini', 'React', 'TypeScript'],
+    github: 'https://github.com/agosro/tracker-calorias-mango',
+    live: 'https://tracker-calorias-mango-demo.vercel.app/',
+  },
+  {
     id: 'sooni',
     category: 'web',
     color: 'lime',
-    file: '01 · sooni-skincare',
+    file: '02 · sooni-skincare',
     badge: 'E-commerce',
     image: sooniImg,
     tags: ['React', 'Node.js', 'MongoDB', 'JWT'],
@@ -21,7 +33,7 @@ export const projects = [
     id: 'docuassist',
     category: 'ia',
     color: 'peri',
-    file: '02 · docuassist.ai',
+    file: '03 · docuassist.ai',
     badge: 'RAG',
     image: docuassistImg,
     tags: ['Python', 'FastAPI', 'LangGraph', 'Cohere', 'ChromaDB'],
@@ -32,7 +44,7 @@ export const projects = [
     id: 'maestro',
     category: 'ia',
     color: 'lime',
-    file: '03 · maestro-cuentos',
+    file: '04 · maestro-cuentos',
     badgeKey: 'projects.chatbot',
     image: maestroImg,
     tags: ['Python', 'LangChain', 'Cohere', 'ChromaDB'],
@@ -43,7 +55,7 @@ export const projects = [
     id: 'school',
     category: 'web',
     color: 'teal',
-    file: '04 · sistema-escolar',
+    file: '05 · sistema-escolar',
     badgeKey: 'projects.thesis',
     image: tesisImg,
     tags: ['React', 'Java', 'Spring Boot', 'MySQL'],
@@ -54,7 +66,7 @@ export const projects = [
     id: 'weather',
     category: 'web',
     color: 'peri',
-    file: '05 · weather-app',
+    file: '06 · weather-app',
     badge: 'APIs',
     image: weatherImg,
     tags: ['JavaScript', 'HTML', 'CSS'],
@@ -65,7 +77,7 @@ export const projects = [
     id: 'pomodoro',
     category: 'web',
     color: 'teal',
-    file: '06 · pomodoro-kitty',
+    file: '07 · pomodoro-kitty',
     badgeKey: 'projects.productivity',
     image: pomodoroImg,
     tags: ['JavaScript', 'HTML', 'CSS'],

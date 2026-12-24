@@ -68,6 +68,7 @@
     "next": "Next",
     "page": "Page {{num}}",
     "chatbot": "AI chatbot",
+    "assistant": "AI assistant",
     "thesis": "Thesis",
     "productivity": "Productivity"
   },
@@ -130,6 +131,10 @@
     "sooni": {
       "title": "SOONI Skincare",
       "description": "Fullstack Korean skincare store: persistent cart, MercadoPago checkout, order tracking, admin dashboard with roles and Google OAuth."
+    },
+    "mango": {
+      "title": "Calorie Tracker",
+      "description": "App to log meals by talking or typing to an AI: it works out calories and macros, and saves recipes, custom foods and daily goals."
     },
     "school": {
       "title": "School Management (Thesis)",
