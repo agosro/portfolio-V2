@@ -68,6 +68,7 @@
     "next": "Siguiente",
     "page": "Página {{num}}",
     "chatbot": "Chatbot IA",
+    "assistant": "Asistente IA",
     "thesis": "Tesis",
     "productivity": "Productividad"
   },
@@ -130,6 +131,10 @@
     "sooni": {
       "title": "SOONI Skincare",
       "description": "E-commerce fullstack de skincare coreano: carrito persistente, checkout con MercadoPago, tracking de pedidos, dashboard con roles y Google OAuth."
+    },
+    "mango": {
+      "title": "Tracker de calorías",
+      "description": "App para registrar comidas hablándole o escribiéndole a una IA: calcula calorías y macros, y guarda recetas, alimentos propios y objetivos diarios."
     },
     "school": {
       "title": "Gestión Escolar (Tesis)",
